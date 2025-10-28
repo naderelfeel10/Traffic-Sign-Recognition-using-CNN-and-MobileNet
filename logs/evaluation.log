@@ -1,0 +1,65 @@
+2025-10-27 16:39:44 [INFO] CNN Test Evaluation - Loss: 0.0969, Accuracy: 0.9749
+2025-10-27 16:40:21 [ERROR] Error during evaluation: Unknown format code 'f' for object of type 'str'
+Traceback (most recent call last):
+  File "d:\DeepLearning\Keras\Traffic_sign_recognition\src\evaluate.py", line 39, in cnn_evaluation
+    logger.info(f"CNN Classification Report : {classification_report(y_true,pred):.4f}")
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unknown format code 'f' for object of type 'str'
+2025-10-27 16:42:49 [INFO] CNN Test Evaluation - Loss: 0.0969, Accuracy: 0.9749
+2025-10-27 16:43:25 [INFO] 
+CNN Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.95      1.00      0.98        60
+           1       0.96      1.00      0.98       720
+           2       0.99      0.98      0.99       750
+           3       0.96      0.95      0.96       450
+           4       0.99      0.99      0.99       660
+           5       0.94      0.97      0.96       630
+           6       0.97      0.97      0.97       150
+           7       0.97      1.00      0.98       450
+           8       0.98      0.95      0.96       450
+           9       0.95      1.00      0.98       480
+          10       1.00      0.99      1.00       660
+          11       0.96      0.99      0.98       420
+          12       1.00      0.98      0.99       690
+          13       0.99      1.00      0.99       720
+          14       1.00      1.00      1.00       270
+          15       0.96      1.00      0.98       210
+          16       1.00      1.00      1.00       150
+          17       1.00      0.91      0.95       360
+          18       0.97      0.94      0.96       390
+          19       1.00      1.00      1.00        60
+          20       0.93      1.00      0.96        90
+          21       0.91      0.96      0.93        90
+          22       0.99      0.76      0.86       120
+          23       0.99      0.99      0.99       150
+          24       0.80      1.00      0.89        90
+          25       0.95      0.97      0.96       480
+          26       0.97      0.96      0.96       180
+          27       0.97      0.60      0.74        60
+          28       1.00      1.00      1.00       150
+          29       0.91      0.98      0.94        90
+          30       0.92      0.89      0.90       150
+          31       0.99      0.99      0.99       270
+          32       1.00      0.88      0.94        60
+          33       1.00      0.99      1.00       210
+          34       0.93      1.00      0.96       120
+          35       0.99      0.98      0.99       390
+          36       0.99      0.99      0.99       120
+          37       0.97      0.98      0.98        60
+          38       1.00      0.98      0.99       690
+          39       1.00      0.99      0.99        90
+          40       0.94      0.97      0.95        90
+          41       0.81      1.00      0.90        60
+          42       0.99      0.89      0.94        90
+
+    accuracy                           0.97     12630
+   macro avg       0.97      0.96      0.96     12630
+weighted avg       0.98      0.97      0.97     12630
+
+2025-10-27 18:36:17 [INFO] mobile_net_model Test Evaluation - Loss: 0.1690, Accuracy: 0.9625
+
+2025-10-27 18:55:29 [INFO] mobile_net_model Test Evaluation - Loss: 0.1690, Accuracy: 0.9625
+
+2025-10-27 18:59:30 [INFO] mobile_net_model Test Evaluation - Loss: 0.1690, Accuracy: 0.9625
